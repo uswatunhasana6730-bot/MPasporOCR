@@ -22,5 +22,5 @@ Prototype Android native berbasis Kotlin untuk demonstrasi usulan OCR pada tahap
 - Pemetaan nama/tempat/tanggal lahir masih berupa heuristik prototype dan wajib diperiksa manual.
 - Ini bukan aplikasi resmi Ditjen Imigrasi dan tidak mengirim atau menyimpan data ke server.
 
-**LINK APK: **
+**LINK APK ANDROID : **
 https://drive.google.com/file/d/1B8NzKAd3Av8pqL9rRCs0jTGGj3mnaKo_/view?usp=sharing
